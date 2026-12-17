@@ -6,6 +6,10 @@ sap.ui.define([
 	"use strict";
 
 	return Controller.extend("sap.suite.ui.commons.demokit.tutorial.icecream.controller.ProcessFlow", {
+        onAfterRendering: function () {
+			this.byId("processflow1").optimizeLayout(true);
+		},
+
 		formatMessage: formatMessage,
 
 		onNavButtonPressed: function () {
