@@ -1,0 +1,10 @@
+<mvc:View
+	xmlns:mvc="sap.ui.core.mvc"
+	xmlns="sap.m"
+	controllerName="sap.suite.ui.commons.demokit.tutorial.icecream.controller.Reviews">
+	<Page
+		title="{i18n>timelineTitle}"
+		showNavButton="true"
+		navButtonPress=".onNavButtonPressed"
+		backgroundDesign="Solid"/>
+</mvc:View>
