@@ -15,5 +15,6 @@
 			"action": "display",
 			"rootPath": "./apps/bulletin-board/"
 		}
-	]
+	],
+	"beforeFlpStart": "module:launchpad/beforeFlpStart"
 }
