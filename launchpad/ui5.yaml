@@ -1,0 +1,39 @@
+specVersion: "4.0"
+metadata:
+  name: launchpad
+type: application
+framework:
+  name: SAPUI5
+  version: "1.154.0"
+  libraries:
+    - name: sap.f
+    - name: sap.m
+    - name: sap.suite.ui.commons
+    - name: sap.suite.ui.microchart
+    - name: sap.ui.core
+    - name: sap.ui.layout
+    - name: sap.ushell
+    - name: sap.viz
+    - name: themelib_sap_horizon
+server:
+  customMiddleware:
+    - name: ui5-middleware-servestatic
+      afterMiddleware: compression
+      mountPath: /apps/manage-products
+      configuration:
+        rootPath: ../manage-products/webapp
+    - name: ui5-middleware-servestatic
+      afterMiddleware: compression
+      mountPath: /apps/ice-cream-machine
+      configuration:
+        rootPath: ../ice-cream-machine/webapp
+    - name: ui5-middleware-servestatic
+      afterMiddleware: compression
+      mountPath: /apps/bulletin-board
+      configuration:
+        rootPath: ../bulletin-board/webapp
+    - name: ui5-middleware-servestatic
+      afterMiddleware: compression
+      mountPath: /images
+      configuration:
+        rootPath: ../ice-cream-machine/webapp/images
