@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>SAP Fiori Launchpad</title>
+	<script src="resources/sap/ushell/sandbox/SandboxBootTask.js"></script>
+	<script id="sap-ui-bootstrap"
+		src="resources/sap-ui-core.js"
+		data-sap-ui-async="true"
+		data-sap-ui-compat-version="edge"
+		data-sap-ui-libs="sap.m"
+		data-sap-ui-theme="sap_horizon"
+		data-sap-ui-boot-manifest="sap/ushell/sandbox/sandboxManifest.json"
+		data-sap-ui-resource-roots='{
+			"launchpad": "./",
+			"mycompany.myapp.MyWorklistApp": "./apps/manage-products/",
+			"sap.suite.ui.commons.demokit.tutorial.icecream": "./apps/ice-cream-machine/",
+			"sap.ui.demo.bulletinboard": "./apps/bulletin-board/"
+		}'></script>
+</head>
+<body class="sapUiBody">
+	<div id="canvas"></div>
+</body>
+</html>

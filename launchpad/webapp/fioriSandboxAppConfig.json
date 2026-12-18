@@ -1,0 +1,19 @@
+{
+	"tiles": [
+		{
+			"semanticObject": "ManageProducts",
+			"action": "display",
+			"rootPath": "./apps/manage-products/"
+		},
+		{
+			"semanticObject": "IceCreamMachine",
+			"action": "display",
+			"rootPath": "./apps/ice-cream-machine/"
+		},
+		{
+			"semanticObject": "BulletinBoard",
+			"action": "display",
+			"rootPath": "./apps/bulletin-board/"
+		}
+	]
+}
